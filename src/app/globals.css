@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #faf8f4;
+  --color-oat: #f2efe9;
+  --color-sand-line: #e2ddd3;
+  --color-sand-deep: #cbc3b4;
+  --color-walnut: #1e2421;
+  --color-umber: #37403c;
+  --color-stone-warm: #535c57;
+  --color-stone-muted: #6c746f;
+  --color-sage: #0e3b36;
+  --color-sage-dark: #092a26;
+  --color-sage-soft: #e6efec;
+  --color-clay: #b58218;
+  --color-clay-soft: #f7efe0;
+
+  --font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #faf8f4;
+  color: #1e2421;
+}
+
+body {
+  background-color: #faf8f4;
+  color: #1e2421;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+::selection {
+  background-color: #e6efec;
+  color: #0e3b36;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #0e3b36;
+  outline-offset: 2px;
+}
+
+.paper-surface {
+  background-color: #faf8f4;
+  background-image: radial-gradient(rgba(14, 59, 54, 0.03) 1px, transparent 0);
+  background-size: 24px 24px;
+}

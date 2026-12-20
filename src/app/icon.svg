@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Salon Filipa Coiffure">
+  <rect width="64" height="64" rx="18" fill="#0E3B36" />
+  <path
+    d="M19 46V18h26M19 32h18"
+    fill="none"
+    stroke="#FAF8F4"
+    stroke-width="3.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="43" cy="43" r="4.4" fill="#D5A021" />
+</svg>
