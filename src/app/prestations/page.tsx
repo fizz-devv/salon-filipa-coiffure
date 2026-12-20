@@ -51,13 +51,15 @@ export default function PrestationsPage() {
               <ul className="divide-y divide-sand-line/70 rounded-2xl border border-sand-line bg-cream px-6">
                 {service.items.map((item) => (
                   <li
-                    key={item}
+                    key={item.label}
                     className="flex items-center justify-between gap-4 py-4 text-sm text-umber"
                   >
-                    <span className="font-medium">{item}</span>
-                    <span className="shrink-0 text-xs text-stone-muted">
-                      Sur rendez-vous
-                    </span>
+                    <span className="font-medium">{item.label}</span>
+                    {item.tag ? (
+                      <span className="shrink-0 text-xs text-stone-muted">
+                        {item.tag}
+                      </span>
+                    ) : null}
                   </li>
                 ))}
               </ul>

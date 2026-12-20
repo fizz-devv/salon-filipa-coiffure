@@ -120,16 +120,28 @@ export const NAV_LINKS = [
   { href: "/contact", label: "Contact" },
 ] as const;
 
-export const SERVICES = [
+export type ServiceItem = {
+  label: string;
+  tag?: string;
+};
+
+export type ServiceGroup = {
+  index: string;
+  title: string;
+  description: string;
+  items: readonly ServiceItem[];
+};
+
+export const SERVICES: readonly ServiceGroup[] = [
   {
     index: "01",
     title: "Femme",
     description:
       "Coupes, permanentes et coiffures de cérémonie réalisées selon vos envies.",
     items: [
-      "Coupe femme",
-      "Permanente",
-      "Coiffure de cérémonie",
+      { label: "Coupe femme" },
+      { label: "Permanente" },
+      { label: "Coiffure de cérémonie", tag: "Dimanche sur RDV possible" },
     ],
   },
   {
@@ -138,8 +150,8 @@ export const SERVICES = [
     description:
       "Coupes mixtes pour toute la famille, dans un salon lumineux et à taille humaine.",
     items: [
-      "Coupe homme",
-      "Coupe enfant",
+      { label: "Coupe homme" },
+      { label: "Coupe enfant" },
     ],
   },
   {
@@ -148,11 +160,11 @@ export const SERVICES = [
     description:
       "Colorations naturelles choisies au salon, et vente de produits capillaires sur place.",
     items: [
-      "Couleur naturelle",
-      "Vente de produits au salon",
+      { label: "Couleur naturelle" },
+      { label: "Vente de produits au salon", tag: "Disponible au salon" },
     ],
   },
-] as const;
+];
 
 export function buildJsonLd() {
   const openingHoursSpecification = SITE.openingHours
